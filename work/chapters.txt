@@ -1,0 +1,38 @@
+;FFMETADATA1
+title=Vesper · The Clockwork Vault
+comment=A complete 48-move solve performed in the real-time clockwork vault.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=8600
+title=The Clockwork Vault
+[CHAPTER]
+TIMEBASE=1/1000
+START=8600
+END=24900
+title=The Meridian
+[CHAPTER]
+TIMEBASE=1/1000
+START=24900
+END=36300
+title=Night Garden
+[CHAPTER]
+TIMEBASE=1/1000
+START=36300
+END=56360
+title=The Lightworks
+[CHAPTER]
+TIMEBASE=1/1000
+START=56360
+END=70000
+title=Crystal Chimes
+[CHAPTER]
+TIMEBASE=1/1000
+START=70000
+END=82490
+title=The Astral Crown
+[CHAPTER]
+TIMEBASE=1/1000
+START=82490
+END=96000
+title=Vesper Takes Flight

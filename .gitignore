@@ -1,0 +1,10 @@
+node_modules/
+work/*.jpg
+work/*.mp4
+work/*.wav
+work/qa.html
+work/film.html
+work/movie.js
+work/lens.js
+work/progress.txt
+outputs/*.mp4
