@@ -1,12 +1,34 @@
-# Vesper · The Clockwork Vault
+<h1 align="center">Vesper · The Clockwork Vault</h1>
 
-A clockmaker hid a tiny marvel behind four mechanical seals. Turn the box, trace a path of light, play back a melody and discover what the hands of the clock are keeping safe.
+![Vesper, a gilded puzzle box in a neon-lit workshop](art/vesper.jpg)
 
-**[Download the offline game](https://github.com/thatsavant/vesper/releases/download/v1.0.0/Vesper.html)** · [Watch or download the full solve](https://github.com/thatsavant/vesper/releases/download/v1.0.0/Vesper-Solve.mp4) · [Release files](https://github.com/thatsavant/vesper/releases/tag/v1.0.0)
+<p align="center"><a href="https://github.com/thatsavant/vesper/releases/download/v1.0.0/Vesper.html"><img width="32%" alt="Download game" src="art/play.svg"></a> <a href="https://github.com/thatsavant/vesper/releases/download/v1.0.0/Vesper-Solve.mp4"><img width="32%" alt="Watch the solve" src="art/watch.svg"></a> <a href="#how-it-was-made"><img width="32%" alt="Build journal" src="art/build.svg"></a></p>
 
-![Gold clockwork puzzle box with violet glass in the workshop](outputs/Vesper-Preview.jpg)
+<p align="center"><em>Four seals. A forgotten melody. One secret beneath the lid.</em></p>
+
+<p align="center"><b>3.31 MB</b> offline game　·　<b>5</b> puzzle editions　·　<b>48</b> guided moves in the first solve　·　<b>96 s</b> cinematic</p>
 
 Open **Vesper.html** in a WebGL 2 browser with graphics acceleration enabled. Chrome on Windows was the primary test environment. The game runs from a local file. No installation, server, account, CDN or internet connection is needed to play. The film contains spoilers.
+
+
+
+![ THE FOUR SEALS ](art/locks.svg)
+
+| ![Clockwork dial](art/meridian.jpg) | ![Violet flower switches](art/garden.jpg) |
+|:---|:---|
+| **01　The Meridian** · Turn three linked rings until their jewels meet at midnight. | **02　Night Garden** · Wake five flowers. Each touch changes the two beside it. |
+| ![A path of illuminated brass pipes](art/pipes.jpg) | ![Brass tubes and crystal keys](art/chimes.jpg) |
+| **03　The Lightworks** · Lead violet light across a maze of rotating brass pipes. | **04　Crystal Chimes** · Watch the keys glow and play the six notes back. |
+
+![The Astral Crown on the lid](art/crown.jpg)
+
+**The Astral Crown**　Each seal gives you an hour. The gold dots on the lid tell you how to use it.
+
+
+
+![ AT THE WORKBENCH ](art/controls.svg)
+
+![The playable vault](outputs/Vesper-Preview.jpg)
 
 ## Playing
 
@@ -24,6 +46,10 @@ Drag to rotate or tilt. Scroll to zoom. Select a face or one of the four seal sy
 
 The browser stores the edition, solved seals, ring positions, lights, tiles, victory and mute setting under `vesper.clockwork.1` in localStorage when available. Partial note and hour sequences reset on reload. Moving the file or changing browsers can separate you from a previous save.
 
+
+
+![ THE BUILD JOURNAL ](art/journal.svg)
+
 ## How it was made
 
 The project was developed with OpenAI Codex from three visual references supplied by the creator. The common details were worn brass, violet glass and exposed clockwork. The design turns those details into controls. The same rules drive the playable version, the walkthrough and the filmed solve.
@@ -39,6 +65,8 @@ The project was developed with OpenAI Codex from three visual references supplie
 [smith.js](work/smith.js) provides reusable construction tools. A gear starts with a toothed outline and circular cutout. Extrusion gives it thickness and bevels. Spokes, rims and a central bearing finish it. Turning a profile around an axis produces the corner posts. Tubes along curves form the gold scrolls.
 
 [case.js](work/case.js) assembles the 4.56 × 3.56 unit body, feet, posts, rim, hinged lid and five local puzzle planes. Fixed ornaments sharing a material are merged within each moving assembly. Rings, switches and the lid retain their own transforms. Decorative gears use scripted motion. The puzzle rules determine which rings actually drive each other.
+
+![Machined gold and luminous glass, macro shot](art/detail.jpg)
 
 ### 3. Give metal and glass different behavior
 
@@ -81,11 +109,17 @@ The crystal pitches are E4, G4, B4, D5 and G5. The music drops in level as the k
 <details>
 <summary>8. Inside the final reveal · spoilers</summary>
 
+![The articulated luna moth](art/wings.jpg)
+
 The lid pivots about its rear hinge through roughly 105 degrees. [moth.js](work/moth.js) constructs a mechanical luna moth with four curved wings, gold veins, luminous eyespots, articulated antennae, a segmented abdomen and six legs. Cubic Bézier curves describe the wing contours. Mirrored wing assemblies hinge open, with separate motion for the forewings, hindwings and feelers. Spiraling light trails fade to drifting motes.
 
 The first edition plays keys 1, 4, 2, 5, 3, 2. The crown reads star, moon, planet, sun, giving XI, VIII, VI, III.
 
 </details>
+
+
+
+![ THE FILMED SOLVE ](art/cinema.svg)
 
 ### 9. Direct the 96-second film
 
@@ -116,6 +150,10 @@ The first edition plays keys 1, 4, 2, 5, 3, 2. The crown reads star, moon, plane
 | Base64 fonts | 51,252 |
 | Markup, styles, notices and remaining text | 33,412 |
 | **Total** | **3,310,113** |
+
+
+
+![ SOURCE &amp; TOOLING ](art/source.svg)
 
 ## Rebuild and test
 
