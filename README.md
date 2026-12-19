@@ -1,5 +1,7 @@
 <h1 align="center">Vesper · The Clockwork Vault</h1>
 
+<h3 align="center"><a href="https://vesper-clockwork.vercel.app/">✦　PLAY VESPER IN YOUR BROWSER　✦</a></h3>
+
 ![Vesper, a gilded puzzle box in a neon-lit workshop](art/vesper.jpg)
 
 <p align="center"><a href="https://github.com/thatsavant/vesper/releases/download/v1.0.0/Vesper.html"><img width="32%" alt="Download game" src="art/play.svg"></a> <a href="https://github.com/thatsavant/vesper/releases/download/v1.0.0/Vesper-Solve.mp4"><img width="32%" alt="Watch the solve" src="art/watch.svg"></a> <a href="#how-it-was-made"><img width="32%" alt="Build journal" src="art/build.svg"></a></p>
